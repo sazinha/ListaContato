@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ListaContato")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af2889bff27b6e0ccbdd09b29d8b8e1e0eea3d4c")]
 [assembly: System.Reflection.AssemblyProductAttribute("ListaContato")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ListaContato")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
