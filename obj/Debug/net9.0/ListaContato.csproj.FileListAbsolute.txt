@@ -1,0 +1,17 @@
+C:\Projetos\ListaContato\bin\Debug\net9.0\ListaContato.exe
+C:\Projetos\ListaContato\bin\Debug\net9.0\ListaContato.deps.json
+C:\Projetos\ListaContato\bin\Debug\net9.0\ListaContato.runtimeconfig.json
+C:\Projetos\ListaContato\bin\Debug\net9.0\ListaContato.dll
+C:\Projetos\ListaContato\bin\Debug\net9.0\ListaContato.pdb
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.AssemblyInfoInputs.cache
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.AssemblyInfo.cs
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.csproj.CoreCompileInputs.cache
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.dll
+C:\Projetos\ListaContato\obj\Debug\net9.0\refint\ListaContato.dll
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.pdb
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.genruntimeconfig.cache
+C:\Projetos\ListaContato\obj\Debug\net9.0\ref\ListaContato.dll
+C:\Projetos\ListaContato\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaContato.csproj.AssemblyReference.cache
+C:\Projetos\ListaContato\obj\Debug\net9.0\ListaCon.F98B5864.Up2Date
